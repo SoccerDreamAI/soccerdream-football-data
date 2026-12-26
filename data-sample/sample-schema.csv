@@ -1,0 +1,29 @@
+field_name,group,type,description,source_type,update_timing,example_value
+match_id,match,identifier,平台内比赛唯一 ID,platform,pre-match,example-000001
+league_id,match,identifier,联赛唯一 ID,platform,pre-match,example-league-01
+league_name,match,string,联赛名称,public fixture data,pre-match,Example League
+kickoff_utc,match,datetime,开赛时间（UTC）,public fixture data,pre-match,2026-01-01T20:00:00Z
+home_team,match,string,主队名称,public fixture data,pre-match,Example FC Home
+away_team,match,string,客队名称,public fixture data,pre-match,Example FC Away
+home_recent_form,form,string,主队近 5/10 场战绩序列（胜平负）,public match data,pre-match,W-D-W-L-W (example)
+away_recent_form,form,string,客队近 5/10 场战绩序列（胜平负）,public match data,pre-match,L-D-W-D-L (example)
+home_home_split,form,string,主队主场分项表现摘要,public match data,pre-match,example summary
+away_away_split,form,string,客队客场分项表现摘要,public match data,pre-match,example summary
+head_to_head_sample_size,sample,integer,历史交锋样本场次,public match data,pre-match,4 (example)
+head_to_head_window,sample,string,历史交锋样本时间范围,public match data,pre-match,2024-01 to 2025-12 (example)
+sample_note,sample,string,样本不足或时效提示（无则为空）,platform,pre-match,example note
+injuries_home,squad,string,主队伤停摘要（公开报道）,public reports,pre-match,example summary
+injuries_away,squad,string,客队伤停摘要（公开报道）,public reports,pre-match,example summary
+suspensions,squad,string,停赛信息（公开报道）,public reports,pre-match,example summary
+rest_days_home,schedule,integer,主队距上一场比赛的休息天数,public fixture data,pre-match,6 (example)
+rest_days_away,schedule,integer,客队距上一场比赛的休息天数,public fixture data,pre-match,4 (example)
+consecutive_away_flag,schedule,boolean,客队是否连续客场,public fixture data,pre-match,false (example)
+missing_fields,profile,string,数据画像缺项清单（无缺项为空）,platform,pre-match,example: injuries_away
+model_id,model,identifier,给出判断的联赛专精模型 ID,platform,pre-match,example-model-01
+model_league,model,string,该模型所属联赛,platform,pre-match,Example League
+model_reading,model,string,模型对本场的判断维度记录（数据面读法）,platform,pre-match,example reading
+disagreement_points,model,string,本场模型分歧点标注（分歧所在维度）,platform,pre-match,example: squad sensitivity
+final_score,review,string,实际比分,public match data,post-match,0-0 (example)
+review_status,review,string,复盘状态（pending / reconciled）,platform,post-match,reconciled (example)
+deviation_notes,review,string,逐项对账的偏差归因,platform,post-match,example notes
+settled,review,boolean,是否计入已结算样本（完成对账为 true）,platform,post-match,true (example)

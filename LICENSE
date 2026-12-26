@@ -1,0 +1,31 @@
+License terms for SoccerDreamAI/soccerdream-football-data
+==========================================================
+
+1) Documentation and templates (all Markdown/text documentation in this
+   repository, including README files, the methodology notes and the review
+   template) are licensed under the Creative Commons Attribution 4.0
+   International License (CC BY 4.0).
+
+   Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+   Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+   You are free to share and adapt these materials for any purpose, provided
+   you give appropriate credit to SoccerDream AI (soccerdreamai.com) and
+   link back to the source.
+
+2) Sample data files (files under data-sample/, including sample-schema.csv)
+   are licensed under the Creative Commons Attribution-NonCommercial 4.0
+   International License (CC BY-NC 4.0).
+
+   Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+   Human-readable summary: https://creativecommons.org/licenses/by-nc/4.0/
+
+   You are free to share and adapt these files for non-commercial purposes,
+   provided you give appropriate credit to SoccerDream AI
+   (soccerdreamai.com) and link back to the source.
+
+Unless a file states otherwise, rule (1) applies to documentation and
+templates and rule (2) applies to sample data files.
+
+Content in this repository is AI data analysis provided for study and
+research only. No outcome is guaranteed. 18+.
